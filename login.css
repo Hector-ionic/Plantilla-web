@@ -1,0 +1,72 @@
+/* login.css */
+/* Overlay completo */
+#loginModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Caja de login */
+.login-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 6px;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Título */
+.login-box h2 {
+  margin-bottom: 1rem;
+  color: var(--green-dark);
+  text-align: center;
+}
+
+/* Labels e inputs */
+.login-box label {
+  display: block;
+  margin: 0.5rem 0 0.25rem;
+  font-size: 0.9rem;
+}
+
+.login-box input,
+.login-box select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--gray);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  background: #fafafa;
+}
+
+/* Botón de entrada */
+.login-box .btn {
+  margin-top: 1rem;
+  width: 100%;
+  background: var(--green);
+  color: #fff;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.login-box .btn:hover {
+  background: var(--green-dark);
+}
+
+/* Mensaje de error */
+.login-box .error {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  text-align: center;
+}

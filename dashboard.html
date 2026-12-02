@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard – Sistema Académico</title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <nav class="sidebar">
+    <div class="logo">Mi Academia</div>
+    <ul>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="mensajes.html">Mensajes</a></li>
+      <li><a href="tareas.html">Tareas</a></li>
+    </ul>
+  </nav>
+
+  <main class="main">
+    <section id="dashboard" class="section">
+      <h1>Dashboard</h1>
+      <div class="cards">
+        <div class="card">
+          <h2>Cursos</h2>
+          <p id="cntCursos">0</p>
+        </div>
+        <div class="card">
+          <h2>Eventos</h2>
+          <p id="cntEventos">0</p>
+        </div>
+        <div class="card">
+          <h2>Mensajes</h2>
+          <p id="cntMsgs">0</p>
+        </div>
+        <div class="card">
+          <h2>Tareas</h2>
+          <p id="cntTasks">0</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

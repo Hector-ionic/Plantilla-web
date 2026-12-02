@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tareas – Sistema Académico</title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="tareas.css">
+</head>
+<body>
+
+  <nav class="sidebar">
+    <div class="logo">Mi Academia</div>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="mensajes.html">Mensajes</a></li>
+      <li><a href="tareas.html" class="active">Tareas</a></li>
+    </ul>
+  </nav>
+
+  <main class="main">
+    <section id="tareas" class="section">
+      <h1>Tareas</h1>
+      <button id="btnAddTask" class="btn-new hidden">+ Nueva Tarea</button>
+      <div id="formTask" class="form-popup hidden">
+        <input id="tkTitle" type="text" placeholder="Título de la tarea">
+        <select id="tkNivel">
+          <option value="">Selecciona nivel</option>
+          <option value="Primaria">Primaria</option>
+          <option value="Secundaria">Secundaria</option>
+        </select>
+        <select id="tkCurso" disabled>
+          <option value="">1° A–6° B</option>
+        </select>
+        <input id="tkDate" type="date">
+        <textarea id="tkDesc" rows="3" placeholder="Descripción"></textarea>
+        <button id="saveTask" class="btn-new">Guardar</button>
+      </div>
+
+      <div class="category">
+        <h2>Primaria</h2>
+        <ul class="courses">
+          <li>1° A</li><li>1° B</li><li>2° A</li><li>2° B</li>
+          <li>3° A</li><li>3° B</li><li>4° A</li><li>4° B</li>
+          <li>5° A</li><li>5° B</li><li>6° A</li><li>6° B</li>
+        </ul>
+      </div>
+
+      <div class="category">
+        <h2>Secundaria</h2>
+        <ul class="courses">
+          <li>1° A</li><li>1° B</li><li>2° A</li><li>2° B</li>
+          <li>3° A</li><li>3° B</li><li>4° A</li><li>4° B</li>
+          <li>5° A</li><li>5° B</li><li>6° A</li><li>6° B</li>
+        </ul>
+      </div>
+
+      <table class="tasks-table">
+        <thead>
+          <tr>
+            <th>Tarea</th>
+            <th>Curso</th>
+            <th>Entrega</th>
+            <th>Descripción</th>
+          </tr>
+        </thead>
+        <tbody id="taskList"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

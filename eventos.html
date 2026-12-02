@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eventos – Sistema Académico</title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="eventos.css">
+</head>
+<body>
+
+  <nav class="sidebar">
+    <div class="logo">Mi Academia</div>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="eventos.html" class="active">Eventos</a></li>
+      <li><a href="mensajes.html">Mensajes</a></li>
+      <li><a href="tareas.html">Tareas</a></li>
+    </ul>
+  </nav>
+
+  <main class="main">
+    <section id="eventos" class="section">
+      <h1>Eventos</h1>
+      <button id="btnAddEvent" class="btn-new hidden">+ Publicar Evento</button>
+      <div id="formEvent" class="form-popup hidden">
+        <input type="text" id="evTitle" placeholder="Título del evento">
+        <input type="date" id="evDate">
+        <textarea id="evDesc" rows="3" placeholder="Descripción"></textarea>
+        <input type="file" id="evImg">
+        <button id="saveEvent" class="btn-new">Guardar</button>
+      </div>
+      <div class="event-list" id="eventList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

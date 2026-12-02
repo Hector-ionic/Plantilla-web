@@ -1,0 +1,44 @@
+/* Chat: ventana y mensajes */
+.chat-window {
+  background: #fff;
+  border-radius: 4px;
+  padding: 0.75rem;
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 0.5rem;
+}
+.message {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: flex-start;
+}
+.message .author {
+  font-weight: bold;
+  margin-right: 0.5rem;
+  color: var(--green-dark);
+}
+.message.received .text {
+  background: var(--gray);
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+.message.sent .text {
+  background: var(--green-light);
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin-left: auto;
+}
+.message .time {
+  font-size: 0.75rem;
+  color: var(--gray);
+  margin-left: 0.5rem;
+}
+.chat-input {
+  display: flex;
+}
+.chat-input input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid var(--gray);
+  border-radius: 4px 0 0 4px;
+}

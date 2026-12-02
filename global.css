@@ -1,0 +1,114 @@
+/* Variables y reset */
+:root {
+  --green-dark: #264d26;
+  --green: #398039;
+  --green-light: #5da75d;
+  --green-lighter: #a3d6a3;
+  --gray-dark: #333;
+  --gray: #777;
+  --gray-light: #f2f2f2;
+  --gray-bg: #fafafa;
+}
+
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--gray-bg);
+  color: var(--gray-dark);
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar común */
+.sidebar {
+  width: 240px;
+  background: var(--green-dark);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar .logo {
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+.sidebar ul {
+  list-style: none;
+  flex-grow: 1;
+}
+.sidebar li {
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.sidebar a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+}
+.sidebar a:hover,
+.sidebar a.active {
+  background: var(--green);
+}
+
+/* Main container común */
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+/* Botones comunes */
+.btn-new,
+.btn-chat,
+.btn {
+  background: var(--green);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn-new:hover,
+.btn-chat:hover,
+.btn:hover {
+  background: var(--green-dark);
+}
+
+/* Ocultar por defecto */
+.hidden {
+  display: none;
+}
+
+/* Form pop-up común */
+.form-popup {
+  background: #fff;
+  padding: 1rem;
+  border: 1px solid var(--gray);
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+/* Tablas genéricas */
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.tasks-table th,
+.tasks-table td {
+  padding: 0.75rem;
+  text-align: left;
+}
+.tasks-table th {
+  background: var(--green);
+  color: #fff;
+}
+.tasks-table td {
+  border-top: 1px solid var(--gray-light);
+}

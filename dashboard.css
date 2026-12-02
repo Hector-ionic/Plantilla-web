@@ -1,0 +1,17 @@
+/* Dashboard: tarjetas de métricas */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-left: 4px solid var(--green);
+  border-radius: 4px;
+  text-align: center;
+}
+.card h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}

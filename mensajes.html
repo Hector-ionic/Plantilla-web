@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mensajes – Sistema Académico</title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="mensajes.css">
+</head>
+<body>
+
+  <nav class="sidebar">
+    <div class="logo">Mi Academia</div>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="mensajes.html" class="active">Mensajes</a></li>
+      <li><a href="tareas.html">Tareas</a></li>
+    </ul>
+  </nav>
+
+  <main class="main">
+    <section id="mensajes" class="section">
+      <h1>Mensajes</h1>
+      <div id="chatWindow" class="chat-window"></div>
+      <div class="chat-input">
+        <input id="chatText" type="text" placeholder="Escribe un mensaje…">
+        <button id="sendMsg" class="btn-chat">Enviar</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

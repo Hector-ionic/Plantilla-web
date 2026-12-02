@@ -1,0 +1,34 @@
+/* Tareas: categorías y cursos */
+.category {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+.category h2 {
+  margin-bottom: 0.5rem;
+  color: var(--green-dark);
+}
+.courses {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.courses li {
+  background: var(--green-lighter);
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* Formulario de nueva tarea */
+#formTask input,
+#formTask select,
+#formTask textarea {
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border: 1px solid var(--gray);
+  border-radius: 4px;
+}
